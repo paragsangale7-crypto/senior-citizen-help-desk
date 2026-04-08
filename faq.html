@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ - Senior Citizens Digital Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="translations.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html" style="text-decoration: none; color: white;">
+                        <i class="fas fa-laptop-medical"></i>
+                        <span>Senior Digital Help Desk</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="help-topics.html" class="nav-link" data-translate="Help Topics">Help Topics</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="faq.html" class="nav-link" data-translate="FAQ">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-link" data-translate="Resources">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <select id="language-selector" onchange="changeLanguage(this.value)">
+                            <option value="en">English</option>
+                            <option value="mr">मराठी</option>
+                        </select>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- FAQ Section -->
+    <section class="faq page-section">
+        <div class="container">
+            <h1 class="page-title" data-translate="Frequently Asked Questions">Frequently Asked Questions</h1>
+
+            <div class="faq-categories">
+                <div class="category-section">
+                    <h2>Getting Started</h2>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <h3>How do I create an email account?</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Creating an email account is easy! Here's how:</p>
+                                <ol>
+                                    <li>Go to Gmail.com or Outlook.com</li>
+                                    <li>Click "Create account" or "Sign up"</li>
+                                    <li>Fill in your personal information</li>
+                                    <li>Choose a username and password</li>
+                                    <li>Verify your phone number</li>
+                                    <li>Accept the terms and conditions</li>
+                                </ol>
+                                <p>Need help? Contact us for step-by-step assistance!</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <h3>How can I stay safe online?</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Here are essential online safety tips:</p>
+                                <ul>
+                                    <li>Never share personal information with strangers</li>
+                                    <li>Use strong, unique passwords</li>
+                                    <li>Be cautious of suspicious emails or links</li>
+                                    <li>Keep your software updated</li>
+                                    <li>Use antivirus software</li>
+                                    <li>Only shop on trusted websites</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-section">
+                    <h2>Common Issues</h2>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <h3>What should I do if I forget my password?</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Don't worry! Here's how to reset your password:</p>
+                                <ol>
+                                    <li>Go to the login page</li>
+                                    <li>Click "Forgot Password" or "Reset Password"</li>
+                                    <li>Enter your email address</li>
+                                    <li>Check your email for reset instructions</li>
+                                    <li>Follow the link and create a new password</li>
+                                </ol>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <div class="faq-question" onclick="toggleFAQ(this)">
+                                <h3>How do I download apps on my smartphone?</h3>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="faq-answer">
+                                <p>Downloading apps is simple:</p>
+                                <ol>
+                                    <li>Open the App Store (iPhone) or Google Play Store (Android)</li>
+                                    <li>Search for the app you want</li>
+                                    <li>Tap "Install" or "Get"</li>
+                                    <li>Wait for the download to complete</li>
+                                    <li>Tap the app icon to open it</li>
+                                </ol>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Senior Digital Help Desk</h3>
+                    <p>Empowering seniors to navigate the digital world with confidence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="help-topics.html">Help Topics</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> 1-800-SENIOR-HELP</p>
+                    <p><i class="fas fa-envelope"></i> help@seniordigitaldesk.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Senior Citizens Digital Help Desk. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

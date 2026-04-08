@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Senior Citizens Digital Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="translations.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html" style="text-decoration: none; color: white;">
+                        <i class="fas fa-laptop-medical"></i>
+                        <span>Senior Digital Help Desk</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="help-topics.html" class="nav-link" data-translate="Help Topics">Help Topics</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="faq.html" class="nav-link" data-translate="FAQ">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-link" data-translate="Resources">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <select id="language-selector" onchange="changeLanguage(this.value)">
+                            <option value="en">English</option>
+                            <option value="mr">मराठी</option>
+                        </select>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact page-section">
+        <div class="container">
+            <h1 class="page-title" data-translate="Get Help">Get Help</h1>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-translate="Contact Information">Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-translate="Phone Support">Phone Support</h4>
+                            <p>1-800-SENIOR-HELP</p>
+                            <p>Monday - Friday: 9 AM - 6 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-translate="Email Support">Email Support</h4>
+                            <p>help@seniordigitaldesk.org</p>
+                            <p>We respond within 24 hours</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-translate="Visit Us">Visit Us</h4>
+                            <p>123 Senior Center Drive</p>
+                            <p>Community City, ST 12345</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <h3 data-translate="Send Us a Message">Send Us a Message</h3>
+                    <form id="contactForm" onsubmit="submitForm(event)">
+                        <div class="form-group">
+                            <label for="name" data-translate="Name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-translate="Email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-translate="Phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="topic" data-translate="Help Topic">Help Topic</label>
+                            <select id="topic" name="topic">
+                                <option value="">Select a topic</option>
+                                <option value="email">Email Help</option>
+                                <option value="internet">Internet Safety</option>
+                                <option value="smartphone">Smartphone Help</option>
+                                <option value="social-media">Social Media</option>
+                                <option value="online-shopping">Online Shopping</option>
+                                <option value="video-calls">Video Calls</option>
+                                <option value="banking">Online Banking</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-translate="Message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Please describe what you need help with..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-translate="Send Message">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Senior Digital Help Desk</h3>
+                    <p>Empowering seniors to navigate the digital world with confidence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="help-topics.html">Help Topics</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> 1-800-SENIOR-HELP</p>
+                    <p><i class="fas fa-envelope"></i> help@seniordigitaldesk.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Senior Citizens Digital Help Desk. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

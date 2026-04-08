@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helpful Resources - Senior Citizens Digital Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="translations.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html" style="text-decoration: none; color: white;">
+                        <i class="fas fa-laptop-medical"></i>
+                        <span>Senior Digital Help Desk</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="help-topics.html" class="nav-link" data-translate="Help Topics">Help Topics</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="faq.html" class="nav-link" data-translate="FAQ">FAQ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-link" data-translate="Resources">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <select id="language-selector" onchange="changeLanguage(this.value)">
+                            <option value="en">English</option>
+                            <option value="mr">मराठी</option>
+                        </select>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Resources Section -->
+    <section class="resources page-section">
+        <div class="container">
+            <h1 class="page-title" data-translate="Helpful Resources">Helpful Resources</h1>
+
+            <div class="resources-categories">
+                <div class="category-section">
+                    <h2>Learning Materials</h2>
+                    <div class="resources-grid">
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h3>Step-by-Step Guides</h3>
+                            <p>Detailed tutorials with screenshots for common tasks</p>
+                            <button class="btn btn-outline" onclick="openResource('guides')" data-translate="View Guide">View Guides</button>
+                        </div>
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <h3>Video Tutorials</h3>
+                            <p>Watch and learn with our video demonstrations</p>
+                            <button class="btn btn-outline" onclick="openResource('videos')" data-translate="Watch Videos">Watch Videos</button>
+                        </div>
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-download"></i>
+                            </div>
+                            <h3>Downloadable PDFs</h3>
+                            <p>Print-friendly guides you can keep handy</p>
+                            <button class="btn btn-outline" onclick="openResource('pdfs')" data-translate="Download PDFs">Download PDFs</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-section">
+                    <h2>Support Services</h2>
+                    <div class="resources-grid">
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <h3>Phone Support</h3>
+                            <p>Call us for personalized assistance</p>
+                            <button class="btn btn-outline" onclick="openResource('phone')" data-translate="Call Now">Call Now</button>
+                        </div>
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3>Online Chat</h3>
+                            <p>Get instant help through our chat service</p>
+                            <button class="btn btn-outline">Start Chat</button>
+                        </div>
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-calendar-alt"></i>
+                            </div>
+                            <h3>In-Person Sessions</h3>
+                            <p>Book a one-on-one training session</p>
+                            <button class="btn btn-outline">Schedule Now</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-section">
+                    <h2>Community Resources</h2>
+                    <div class="resources-grid">
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Discussion Forum</h3>
+                            <p>Connect with other seniors and share experiences</p>
+                            <button class="btn btn-outline">Join Discussion</button>
+                        </div>
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-newspaper"></i>
+                            </div>
+                            <h3>Newsletter</h3>
+                            <p>Stay updated with our monthly digital tips</p>
+                            <button class="btn btn-outline">Subscribe</button>
+                        </div>
+                        <div class="resource-card">
+                            <div class="resource-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h3>Local Centers</h3>
+                            <p>Find tech help centers near you</p>
+                            <button class="btn btn-outline">Find Centers</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Senior Digital Help Desk</h3>
+                    <p>Empowering seniors to navigate the digital world with confidence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="help-topics.html">Help Topics</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> 1-800-SENIOR-HELP</p>
+                    <p><i class="fas fa-envelope"></i> help@seniordigitaldesk.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Senior Citizens Digital Help Desk. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

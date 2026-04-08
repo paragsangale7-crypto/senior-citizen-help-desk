@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Help - Senior Citizens Digital Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="translations.js"></script>
+</head>
+
+<body>
+    <!-- Header (Same as other pages) -->
+    <header class="header">
+        <!-- ... (same header as healthcare.html) ... -->
+    </header>
+
+    <!-- Emergency Section -->
+    <section class="emergency page-section">
+        <div class="container">
+            <div class="emergency-header">
+                <h1 class="page-title">Emergency Help</h1>
+                <div class="emergency-alert">
+                    <div class="emergency-button" onclick="callEmergency()">
+                        <i class="fas fa-phone"></i>
+                        <span>Call 911</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="emergency-grid">
+                <!-- Quick Actions -->
+                <div class="emergency-card quick-actions">
+                    <h2>Quick Actions</h2>
+                    <div class="action-buttons">
+                        <button class="action-btn ambulance" onclick="requestAmbulance()">
+                            <i class="fas fa-ambulance"></i>
+                            Request Ambulance
+                        </button>
+                        <button class="action-btn medical" onclick="medicalEmergency()">
+                            <i class="fas fa-heartbeat"></i>
+                            Medical Emergency
+                        </button>
+                        <button class="action-btn police" onclick="callPolice()">
+                            <i class="fas fa-shield-alt"></i>
+                            Call Police
+                        </button>
+                        <button class="action-btn fire" onclick="callFire()">
+                            <i class="fas fa-fire"></i>
+                            Fire Emergency
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Emergency Contacts -->
+                <div class="emergency-card contacts">
+                    <h2>Emergency Contacts</h2>
+                    <div class="contact-list" id="emergencyContacts">
+                        <!-- Contacts will be loaded from JavaScript -->
+                    </div>
+                    <button class="btn btn-outline" onclick="addEmergencyContact()">
+                        <i class="fas fa-plus"></i> Add Contact
+                    </button>
+                </div>
+
+                <!-- Medical Information -->
+                <div class="emergency-card medical-info">
+                    <h2>Medical Information</h2>
+                    <div class="medical-details">
+                        <div class="info-item">
+                            <h3>Blood Type</h3>
+                            <p id="bloodType">A+</p>
+                            <button class="edit-btn" onclick="editMedicalInfo('bloodType')">Edit</button>
+                        </div>
+                        <div class="info-item">
+                            <h3>Allergies</h3>
+                            <p id="allergies">Penicillin, Peanuts</p>
+                            <button class="edit-btn" onclick="editMedicalInfo('allergies')">Edit</button>
+                        </div>
+                        <div class="info-item">
+                            <h3>Medical Conditions</h3>
+                            <p id="conditions">Hypertension, Diabetes</p>
+                            <button class="edit-btn" onclick="editMedicalInfo('conditions')">Edit</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Location Services -->
+                <div class="emergency-card location">
+                    <h2>Your Location</h2>
+                    <div id="map" class="location-map">
+                        <!-- Map will be loaded here -->
+                    </div>
+                    <div class="location-details">
+                        <p id="currentAddress">Loading your location...</p>
+                        <button class="btn btn-primary" onclick="updateLocation()">
+                            <i class="fas fa-sync"></i> Update Location
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emergency Instructions -->
+            <div class="emergency-instructions">
+                <h2>Emergency Instructions</h2>
+                <div class="instruction-cards">
+                    <div class="instruction-card">
+                        <h3>Medical Emergency</h3>
+                        <ol>
+                            <li>Stay calm and assess the situation</li>
+                            <li>Call 911 immediately</li>
+                            <li>Follow dispatcher's instructions</li>
+                            <li>Have medical info ready</li>
+                        </ol>
+                    </div>
+                    <div class="instruction-card">
+                        <h3>Fire Emergency</h3>
+                        <ol>
+                            <li>Get out immediately</li>
+                            <li>Call 911</li>
+                            <li>Do not use elevators</li>
+                            <li>Meet at designated spot</li>
+                        </ol>
+                    </div>
+                    <div class="instruction-card">
+                        <h3>Security Emergency</h3>
+                        <ol>
+                            <li>Find safe location</li>
+                            <li>Lock doors if possible</li>
+                            <li>Call 911</li>
+                            <li>Stay quiet and wait for help</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <!-- ... (same footer as healthcare.html) ... -->
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="emergency.js"></script>
+</body>
+
+</html>

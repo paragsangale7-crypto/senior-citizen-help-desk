@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senior Citizens Digital Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="translations.js"></script>
+</head>
+
+<body>
+    <!-- Header with Side Navigation -->
+    <div class="side-nav">
+        <div class="nav-logo">
+            <i class="fas fa-laptop-medical"></i>
+            <span>Senior Digital Help Desk</span>
+        </div>
+        <nav class="vertical-nav">
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link" data-translate="Home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="healthcare.html" class="nav-link" data-translate="Healthcare">Healthcare</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#help-topics" class="nav-link" data-translate="Help Topics">Help Topics</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#faq" class="nav-link" data-translate="FAQ">FAQ</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#resources" class="nav-link" data-translate="Resources">Resources</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-translate="Contact">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <select id="language-selector" onchange="changeLanguage(this.value)">
+                        <option value="en">English</option>
+                        <option value="mr">मराठी</option>
+                    </select>
+                </li>
+                <li class="nav-item">
+                    <a href="login.html" class="nav-link btn-login" data-translate="Login">Login</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 data-translate="Welcome to Senior Citizens Digital Help Desk">Welcome to Senior Citizens Digital Help Desk</h1>
+                <p data-translate="Your friendly guide to navigating the digital world with confidence and ease">Your friendly guide to navigating the digital world with confidence and ease.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('help-topics')">
+                        <i class="fas fa-search"></i> <span data-translate="Find Help">Find Help</span>
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                        <i class="fas fa-phone"></i> <span data-translate="Contact Us">Contact Us</span>
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-users fa-10x"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-box">
+                <h2>Quick Search</h2>
+                <div class="search-input-group">
+                    <input type="text" id="searchInput" placeholder="What do you need help with? (e.g., email, internet, smartphone, banking)" aria-label="Search for help topics">
+                    <button class="search-btn" onclick="searchHelp()">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div id="searchResults" class="search-results"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Help Topics Section -->
+    <section id="help-topics" class="help-topics">
+        <div class="container">
+            <h2 data-translate="Popular Help Topics">Popular Help Topics</h2>
+            <div class="topics-grid">
+                <div class="topic-card" onclick="showTopicDetails('email')">
+                    <div class="topic-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3 data-translate="Email Basics">Email Basics</h3>
+                    <p data-translate="Learn how to send, receive, and manage emails">Learn how to send, receive, and manage emails</p>
+                </div>
+                <div class="topic-card" onclick="showTopicDetails('internet')">
+                    <div class="topic-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 data-translate="Internet Safety">Internet Safety</h3>
+                    <p data-translate="Stay safe while browsing the internet">Stay safe while browsing the internet</p>
+                </div>
+                <div class="topic-card" onclick="showTopicDetails('smartphone')">
+                    <div class="topic-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 data-translate="Smartphone Help">Smartphone Help</h3>
+                    <p data-translate="Master your smartphone and its features">Master your smartphone and its features</p>
+                </div>
+                <div class="topic-card" onclick="showTopicDetails('social-media')">
+                    <div class="topic-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3 data-translate="Social Media">Social Media</h3>
+                    <p data-translate="Connect with family and friends online">Connect with family and friends online</p>
+                </div>
+                <div class="topic-card" onclick="showTopicDetails('online-shopping')">
+                    <div class="topic-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3 data-translate="Online Shopping">Online Shopping</h3>
+                    <p data-translate="Shop safely and securely online">Shop safely and securely online</p>
+                </div>
+                <div class="topic-card" onclick="showTopicDetails('video-calls')">
+                    <div class="topic-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 data-translate="Video Calls">Video Calls</h3>
+                    <p data-translate="Make video calls to family and friends">Make video calls to family and friends</p>
+                </div>
+                <div class="topic-card" onclick="showTopicDetails('banking')">
+                    <div class="topic-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3 data-translate="Online Banking">Online Banking</h3>
+                    <p data-translate="Bank safely online and manage your finances">Bank safely online and manage your finances</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Topic Details Modal -->
+    <div id="topicModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>How do I create an email account?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Creating an email account is easy! Here's how:</p>
+                        <ol>
+                            <li>Go to Gmail.com or Outlook.com</li>
+                            <li>Click "Create account" or "Sign up"</li>
+                            <li>Fill in your personal information</li>
+                            <li>Choose a username and password</li>
+                            <li>Verify your phone number</li>
+                            <li>Accept the terms and conditions</li>
+                        </ol>
+                        <p>Need help? Contact us for step-by-step assistance!</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>How can I stay safe online?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Here are essential online safety tips:</p>
+                        <ul>
+                            <li>Never share personal information with strangers</li>
+                            <li>Use strong, unique passwords</li>
+                            <li>Be cautious of suspicious emails or links</li>
+                            <li>Keep your software updated</li>
+                            <li>Use antivirus software</li>
+                            <li>Only shop on trusted websites</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>How do I make video calls?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Video calling is a great way to stay connected:</p>
+                        <ol>
+                            <li>Download apps like Zoom, Skype, or FaceTime</li>
+                            <li>Create an account</li>
+                            <li>Add contacts by email or phone number</li>
+                            <li>Click "Call" or "Video Call"</li>
+                            <li>Make sure your camera and microphone are working</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>What should I do if I forget my password?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Don't worry! Here's how to reset your password:</p>
+                        <ol>
+                            <li>Go to the login page</li>
+                            <li>Click "Forgot Password" or "Reset Password"</li>
+                            <li>Enter your email address</li>
+                            <li>Check your email for reset instructions</li>
+                            <li>Follow the link and create a new password</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>How do I download apps on my smartphone?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Downloading apps is simple:</p>
+                        <ol>
+                            <li>Open the App Store (iPhone) or Google Play Store (Android)</li>
+                            <li>Search for the app you want</li>
+                            <li>Tap "Install" or "Get"</li>
+                            <li>Wait for the download to complete</li>
+                            <li>Tap the app icon to open it</li>
+                        </ol>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>How do I check my bank account online?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Checking your bank account online is safe and convenient:</p>
+                        <ol>
+                            <li>Go to your bank's official website</li>
+                            <li>Click "Login" or "Sign In"</li>
+                            <li>Enter your username and password</li>
+                            <li>Verify your identity if prompted</li>
+                            <li>View your account balance and transactions</li>
+                        </ol>
+                        <p><strong>Safety tip:</strong> Always make sure you're on your bank's official website before entering any information.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>How can I transfer money online?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Transferring money online is easy and secure:</p>
+                        <ol>
+                            <li>Log into your online banking account</li>
+                            <li>Look for "Transfer" or "Send Money" option</li>
+                            <li>Enter the recipient's account information</li>
+                            <li>Enter the amount you want to transfer</li>
+                            <li>Review all details carefully</li>
+                            <li>Confirm the transfer</li>
+                        </ol>
+                        <p><strong>Important:</strong> Double-check all account numbers and amounts before confirming.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question" onclick="toggleFAQ(this)">
+                        <h3>How do I pay bills online?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Paying bills online saves time and is secure:</p>
+                        <ol>
+                            <li>Log into your online banking account</li>
+                            <li>Look for "Pay Bills" or "Bill Pay"</li>
+                            <li>Add the company you want to pay</li>
+                            <li>Enter the account number and amount</li>
+                            <li>Choose when to pay (now or schedule for later)</li>
+                            <li>Review and confirm the payment</li>
+                        </ol>
+                        <p><strong>Tip:</strong> You can set up automatic payments for regular bills like utilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources">
+        <div class="container">
+            <h2>Helpful Resources</h2>
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Step-by-Step Guides</h3>
+                    <p>Detailed tutorials with screenshots for common tasks</p>
+                    <button class="btn btn-outline" onclick="openResource('guides')" data-translate="View Guide">View Guides</button>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Tutorials</h3>
+                    <p>Watch and learn with our video demonstrations</p>
+                    <button class="btn btn-outline" onclick="openResource('videos')" data-translate="Watch Videos">Watch Videos</button>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3>Downloadable PDFs</h3>
+                    <p>Print-friendly guides you can keep handy</p>
+                    <button class="btn btn-outline" onclick="openResource('pdfs')" data-translate="Download PDFs">Download PDFs</button>
+                </div>
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+                    <h3>Phone Support</h3>
+                    <p>Call us for personalized assistance</p>
+                    <button class="btn btn-outline" onclick="openResource('phone')" data-translate="Call Now">Call Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get Help</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone Support</h4>
+                            <p>1-800-SENIOR-HELP</p>
+                            <p>Monday - Friday: 9 AM - 6 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Support</h4>
+                            <p>help@seniordigitaldesk.org</p>
+                            <p>We respond within 24 hours</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Senior Center Drive</p>
+                            <p>Community City, ST 12345</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm" onsubmit="submitForm(event)">
+                        <div class="form-group">
+                            <label for="name">Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="topic">Help Topic</label>
+                            <select id="topic" name="topic">
+                                <option value="">Select a topic</option>
+                                <option value="email">Email Help</option>
+                                <option value="internet">Internet Safety</option>
+                                <option value="smartphone">Smartphone Help</option>
+                                <option value="social-media">Social Media</option>
+                                <option value="online-shopping">Online Shopping</option>
+                                <option value="video-calls">Video Calls</option>
+                                <option value="banking">Online Banking</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Please describe what you need help with..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Senior Digital Help Desk</h3>
+                    <p>Empowering seniors to navigate the digital world with confidence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#help-topics">Help Topics</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p><i class="fas fa-phone"></i> 1-800-SENIOR-HELP</p>
+                    <p><i class="fas fa-envelope"></i> help@seniordigitaldesk.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Senior Citizens Digital Help Desk. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

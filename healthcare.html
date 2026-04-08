@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healthcare Services - Senior Citizens Digital Help Desk</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="translations.js"></script>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <a href="index.html" style="text-decoration: none; color: white;">
+                        <i class="fas fa-laptop-medical"></i>
+                        <span>Senior Digital Help Desk</span>
+                    </a>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link" data-translate="Home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="healthcare.html" class="nav-link" data-translate="Healthcare">Healthcare</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="help-topics.html" class="nav-link" data-translate="Help Topics">Help Topics</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="resources.html" class="nav-link" data-translate="Resources">Resources</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link" data-translate="Contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <select id="language-selector" onchange="changeLanguage(this.value)">
+                            <option value="en">English</option>
+                            <option value="mr">मराठी</option>
+                        </select>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Healthcare Services Section -->
+    <section class="healthcare page-section">
+        <div class="container">
+            <h1 class="page-title" data-translate="Healthcare Services">Healthcare Services</h1>
+
+            <div class="healthcare-grid">
+                <!-- Emergency Help -->
+                <div class="healthcare-card">
+                    <div class="healthcare-icon emergency">
+                        <i class="fas fa-ambulance"></i>
+                    </div>
+                    <h3 data-translate="Emergency Help">Emergency Help</h3>
+                    <p data-translate="Quick access to emergency services and support">Quick access to emergency services and support</p>
+                    <a href="emergency.html" class="btn btn-primary">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span data-translate="Access Emergency Services">Access Emergency Services</span>
+                    </a>
+                </div>
+
+                <!-- Medicine Reminders -->
+                <div class="healthcare-card">
+                    <div class="healthcare-icon reminders">
+                        <i class="fas fa-pills"></i>
+                    </div>
+                    <h3 data-translate="Medicine Reminders">Medicine Reminders</h3>
+                    <p data-translate="Set up and manage your medication schedule">Set up and manage your medication schedule</p>
+                    <a href="medicine-reminders.html" class="btn btn-primary">
+                        <i class="fas fa-clock"></i>
+                        <span data-translate="Manage Reminders">Manage Reminders</span>
+                    </a>
+                </div>
+
+                <!-- Online Doctor Consultation -->
+                <div class="healthcare-card">
+                    <div class="healthcare-icon consultation">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3 data-translate="Online Doctor Consultation">Online Doctor Consultation</h3>
+                    <p data-translate="Connect with healthcare professionals online">Connect with healthcare professionals online</p>
+                    <a href="doctor-consultation.html" class="btn btn-primary">
+                        <i class="fas fa-video"></i>
+                        <span data-translate="Start Consultation">Start Consultation</span>
+                    </a>
+                </div>
+
+                <!-- Support Chat/Helpdesk -->
+                <div class="healthcare-card">
+                    <div class="healthcare-icon support">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 data-translate="24/7 Support Chat">24/7 Support Chat</h3>
+                    <p data-translate="Get immediate assistance from our support team">Get immediate assistance from our support team</p>
+                    <a href="support-chat.html" class="btn btn-primary">
+                        <i class="fas fa-headset"></i>
+                        <span data-translate="Chat with Support">Chat with Support</span>
+                    </a>
+                </div>
+
+                <!-- Nearby Services -->
+                <div class="healthcare-card">
+                    <div class="healthcare-icon nearby">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3 data-translate="Nearby Services">Nearby Services</h3>
+                    <p data-translate="Find hospitals, pharmacies, and volunteers near you">Find hospitals, pharmacies, and volunteers near you</p>
+                    <a href="nearby-services.html" class="btn btn-primary">
+                        <i class="fas fa-search-location"></i>
+                        <span data-translate="Find Services">Find Services</span>
+                    </a>
+                </div>
+
+                <!-- Health Records -->
+                <div class="healthcare-card">
+                    <div class="healthcare-icon records">
+                        <i class="fas fa-file-medical"></i>
+                    </div>
+                    <h3 data-translate="Health Records">Health Records</h3>
+                    <p data-translate="Securely store and manage your health records">Securely store and manage your health records</p>
+                    <a href="health-records.html" class="btn btn-primary">
+                        <i class="fas fa-folder-open"></i>
+                        <span data-translate="View Records">View Records</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Senior Digital Help Desk</h3>
+                    <p>Empowering seniors to navigate the digital world with confidence.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="healthcare.html">Healthcare</a></li>
+                        <li><a href="help-topics.html">Help Topics</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Emergency Contact</h4>
+                    <p><i class="fas fa-phone"></i> Emergency: 911</p>
+                    <p><i class="fas fa-phone-alt"></i> Helpline: 1-800-SENIOR-HELP</p>
+                    <p><i class="fas fa-envelope"></i> help@seniordigitaldesk.org</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Senior Citizens Digital Help Desk. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
